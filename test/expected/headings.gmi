@@ -1,0 +1,42 @@
+# Headings
+
+Text before the first heading.
+
+# Level one
+
+Body of level one.
+
+## Level two with a link in the title
+
+=> https://example.com/two	link
+
+Body of level two, linking the same target and another.
+
+=> https://example.com/two	the same target
+=> https://example.com/other	another
+
+### Level three
+
+### Level four
+
+Deep body.
+
+### Level five
+
+# Heading without section
+
+## Child of a heading without section
+
+Child body.
+
+# Keyword, priority and tags
+
+Body.
+
+# A heading with a link only in its title
+
+=> https://example.com/only	link only in its title
+
+## Child
+
+Child body.

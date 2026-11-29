@@ -1,0 +1,46 @@
+# Blocks
+
+Centered text
+
+```
+Line one
+   Indented line two
+```
+
+A special block
+
+――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+
+```python hello
+print("hi")
+```
+
+```
+no language
+```
+
+```
+example text
+```
+
+Between.
+
+```A caption
+━━━━━━
+ a  b 
+──────
+ 1  2 
+━━━━━━
+```
+
+```
+━━━━━━━━━━━━━━
+ plain  table 
+━━━━━━━━━━━━━━
+```
+
+> Quoted line one and line two.
+>
+> Second paragraph.
+
+=> https://example.com/raw	Raw Gemtext

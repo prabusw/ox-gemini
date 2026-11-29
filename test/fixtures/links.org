@@ -1,0 +1,32 @@
+:PROPERTIES:
+:ID: ID-SELF
+:END:
+#+title: Links
+
+* Targets
+A web link [[https://example.com/x][X]], the same target [[https://example.com/x][X again]] and a bare https://example.com/y link.
+An id link [[id:ID-OTHER][Other note]], an id of this very file [[id:ID-SELF][Self]] and the id of a heading here [[id:ID-HEAD][Heading by id]].
+A link to [[*Files][a heading]], to [[#custom][a custom id]], to <<<radio>>> and to a mailto [[mailto:me@example.com][mail me]].
+
+* Files
+Relative [[file:other.org][other file]], with search [[file:other.org::*Section][searched]], a non-Org [[file:notes.txt][notes]] and an absolute [[file:/etc/hosts][hosts]].
+
+** Elsewhere
+:PROPERTIES:
+:CUSTOM_ID: custom
+:ID: ID-HEAD
+:END:
+A radio target is radio. A link in a table:
+
+| [[https://example.com/t][T]] | cell |
+
+#+begin_quote
+A link in a quote [[https://example.com/q][Q]].
+#+end_quote
+
+* Solo
+[[https://example.com/solo][A paragraph that is only a link]]
+
+#+begin_quote
+[[https://example.com/quoted][A quote that is only a link]]
+#+end_quote

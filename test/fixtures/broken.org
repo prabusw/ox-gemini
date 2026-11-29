@@ -1,0 +1,6 @@
+#+title: Broken
+
+* Broken
+- [[id:no-such-id][Gone]]
+
+See [[id:no-such-id][Gone]] in text.

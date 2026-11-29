@@ -1,0 +1,25 @@
+#+title: Lists
+
+1. one
+2. two
+   - nested a
+   - nested b
+- term :: definition
+- [X] done
+- [ ] todo
+- plain item
+
+A list of links:
+
+- [[id:ID-OTHER][Other note]]
+- [[https://example.com/a][Example A]]
+  - [[https://example.com/b][Sub link]]
+  - plain sub item
+- [[https://example.com/c][Link]] followed by text
+- [ ] [[https://example.com/d][Checkbox and link]]
+- tag :: [[https://example.com/e][Tag and link]]
+- [[https://example.com/a][Example A again]]
+- [[*A heading][Link inside the document]]
+
+* A heading
+Text.

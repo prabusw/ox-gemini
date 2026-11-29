@@ -1,0 +1,24 @@
+#+title: Headings
+
+Text before the first heading.
+
+* Level one
+
+Body of level one.
+
+** Level two with a [[https://example.com/two][link]] in the title
+
+Body of level two, linking [[https://example.com/two][the same target]] and [[https://example.com/other][another]].
+
+*** Level three
+**** Level four
+Deep body.
+***** Level five
+* Heading without section
+** Child of a heading without section
+Child body.
+* TODO [#A] Keyword, priority and tags :tag1:tag2:
+Body.
+* A heading with a [[https://example.com/only][link only in its title]]
+** Child
+Child body.

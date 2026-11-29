@@ -1,0 +1,59 @@
+#+title: Blocks
+
+#+begin_center
+Centered text
+#+end_center
+
+#+begin_verse
+Line one
+   Indented line two
+#+end_verse
+
+#+begin_note
+A special block
+#+end_note
+
+-----
+
+#+begin_comment
+Hidden
+#+end_comment
+
+# A comment line
+
+#+name: hello
+#+begin_src python
+print("hi")
+#+end_src
+
+#+begin_src
+no language
+#+end_src
+
+#+begin_example
+example text
+#+end_example
+
+Between.
+
+#+caption: A caption
+| a | b |
+|---+---|
+| 1 | 2 |
+
+| plain | table |
+
+#+begin_quote
+Quoted line one
+and line two.
+
+Second paragraph.
+#+end_quote
+
+#+begin_export gemini
+=> https://example.com/raw	Raw Gemtext
+#+end_export
+
+#+begin_export html
+<p>dropped</p>
+#+end_export

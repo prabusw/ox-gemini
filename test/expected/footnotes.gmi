@@ -1,0 +1,22 @@
+# Footnotes
+
+# Text
+
+A link-only footnote[1], a bare URL footnote[2], a prose footnote[3], a two-paragraph footnote[4], an inline footnote[5] and an inline link-only footnote[6].
+
+## Footnotes
+
+=> https://example.com/one	[1] First
+
+=> https://example.com/two	[2] https://example.com/two
+
+[3] See the third for more, and again.
+=> https://example.com/three	the third
+
+[4] First paragraph.  Second paragraph.
+
+[5] With a link inside it.
+=> https://example.com/inline	link
+
+[6] Inline only
+=> https://example.com/inline-only	Inline only

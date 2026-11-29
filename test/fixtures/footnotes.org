@@ -1,0 +1,15 @@
+#+title: Footnotes
+
+* Text
+A link-only footnote[fn:1], a bare URL footnote[fn:2], a prose footnote[fn:3], a two-paragraph footnote[fn:4], an inline footnote[fn::With a [[https://example.com/inline][link]] inside it.] and an inline link-only footnote[fn::[[https://example.com/inline-only][Inline only]]].
+
+* Footnotes
+[fn:1] [[https://example.com/one][First]]
+
+[fn:2] https://example.com/two
+
+[fn:3] See [[https://example.com/three][the third]] for more, and [[https://example.com/three][again]].
+
+[fn:4] First paragraph.
+
+   Second paragraph.

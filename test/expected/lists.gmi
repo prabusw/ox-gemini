@@ -1,0 +1,30 @@
+# Lists
+
+* one
+* two
+* nested a
+* nested b
+* term :: definition
+* [X] done
+* [ ] todo
+* plain item
+
+A list of links:
+
+=> other.gmi	Other note
+=> https://example.com/a	Example A
+=> https://example.com/b	Sub link
+* plain sub item
+* Link followed by text
+* [ ] Checkbox and link
+* tag :: Tag and link
+=> https://example.com/a	Example A again
+* Link inside the document
+
+=> https://example.com/c	Link
+=> https://example.com/d	Checkbox and link
+=> https://example.com/e	Tag and link
+
+# A heading
+
+Text.

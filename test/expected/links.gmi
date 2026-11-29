@@ -1,0 +1,43 @@
+# Links
+
+# Targets
+
+A web link X, the same target X again and a bare https://example.com/y link. An id link Other note, an id of this very file Self and the id of a heading here Heading by id. A link to a heading, to a custom id, to radio and to a mailto mail me.
+
+=> https://example.com/x	X
+=> https://example.com/y	https://example.com/y
+=> other.gmi	Other note
+=> links.gmi	Self
+=> mailto:me@example.com	mail me
+
+# Files
+
+Relative other file, with search searched, a non-Org notes and an absolute hosts.
+
+=> other.gmi	other file
+=> notes.txt	notes
+=> /etc/hosts	hosts
+
+## Elsewhere
+
+A radio target is radio. A link in a table:
+
+```
+━━━━━━━━━
+ T  cell 
+━━━━━━━━━
+```
+
+> A link in a quote Q.
+
+=> https://example.com/t	T
+=> https://example.com/q	Q
+
+# Solo
+
+A paragraph that is only a link
+
+> A quote that is only a link
+
+=> https://example.com/solo	A paragraph that is only a link
+=> https://example.com/quoted	A quote that is only a link
